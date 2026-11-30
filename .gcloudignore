@@ -1,0 +1,10 @@
+# Cio' che `gcloud run deploy --source .` NON manda a Cloud Build (deploy.sh).
+.gcloudignore
+.git
+.gitignore
+.devcontainer
+.venv/
+__pycache__/
+*.pyc
+# La chiave: in produzione arriva da Secret Manager.
+.env
