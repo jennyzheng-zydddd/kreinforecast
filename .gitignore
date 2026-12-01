@@ -1,4 +1,44 @@
-.venv/
-__pycache__/
-*.pyc
+# The repo holds only what is needed to run the code in src/:
+# src/, pyproject.toml, uv.lock, .python-version, README.md.
+
+# Deploy and container setup
+deploy.sh
+Dockerfile
+.dockerignore
+.gcloudignore
+.devcontainer/
+
+# Secrets
 .env
+.env.*
+*.key
+*.pem
+secrets.toml
+
+# Python environment and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Model weights downloaded locally
+model/
+*.safetensors
+
+# Editors, AI assistants, OS
+CLAUDE.md
+.claude/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
