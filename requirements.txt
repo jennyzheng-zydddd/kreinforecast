@@ -1,0 +1,8 @@
+# Core app (installs without Git). Run with the SAME Python that runs Streamlit:
+#   python -m pip install -r requirements.txt
+streamlit>=1.45
+pandas>=2.1
+numpy>=1.26
+plotly>=5.22
+requests>=2.31
+python-dotenv>=1.0

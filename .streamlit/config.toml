@@ -1,0 +1,21 @@
+# Nordlys enterprise dark theme (app.py adds scoped CSS on top of this).
+[theme]
+base = "dark"
+primaryColor = "#23865F"
+backgroundColor = "#0A0E17"
+secondaryBackgroundColor = "#131B2B"
+textColor = "#F3F6FA"
+borderColor = "#232D42"
+linkColor = "#5BC0EB"
+baseRadius = "6px"
+buttonRadius = "6px"
+showWidgetBorder = true
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap, sans-serif"
+headingFont = "Inter, sans-serif"
+dataframeHeaderBackgroundColor = "#0F1522"
+dataframeBorderColor = "#232D42"
+
+[theme.sidebar]
+backgroundColor = "#0F1522"
+secondaryBackgroundColor = "#131B2B"
+borderColor = "#232D42"

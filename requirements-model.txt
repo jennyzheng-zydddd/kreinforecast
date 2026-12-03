@@ -1,0 +1,4 @@
+# Timestral-28M (local model). Needs Python >= 3.10, and Git for the second line.
+#   python -m pip install -r requirements-model.txt
+torch>=2.4
+timestral @ git+https://github.com/mistralai/timestral.git
